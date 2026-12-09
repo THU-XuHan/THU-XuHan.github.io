@@ -10,6 +10,8 @@ Note: how to sample from a hard-to-sample data distribution by learning a veloci
 
 **Goal**: sample from a hard-to-sample $\mathbb P_{data}$ on $\mathbb R^n$ by sampling an easy distribution and transporting the samples.
 
+**The big picture**: seen through the lens of ODEs, flow matching and diffusion are remarkably simple. Both find a vector field $v(x,\sigma)$ such that the solution map of the ODE $dx_\sigma/d\sigma = v(x_\sigma,\sigma)$ pushes an easy-to-sample distribution forward onto the hard-to-sample $\mathbb P_{data}$. The ODE is the bridge between the two distributions: draw a sample at the easy end, follow the ODE to the other end, and you get a data sample. Everything else, such as noise schedules and training losses, is about how to choose and learn this vector field.
+
 ## Setup
 
 - $Y\sim\mathbb P_{data}$: data, $Y\in\mathbb R^n$
@@ -22,6 +24,8 @@ Note: how to sample from a hard-to-sample data distribution by learning a veloci
 
 - ODE (ordinary differential equation): $dx_\sigma/d\sigma = v^\*\_\sigma(x_\sigma)$, where $x_\sigma\in\mathbb R^n$ is a deterministic trajectory
 - Flow map $\Phi_\sigma: x\mapsto x_0$ integrates the ODE backward from state $x$ at level $\sigma$ to level $0$ (assuming the ODE is well-posed); $\Phi_0=\mathrm{id}$ (identity map)
+
+The key fact below holds at **every** level $\sigma$, not just one special endpoint: whichever $\sigma$ we start from, integrating the ODE back to level $0$ turns $\mathbb P_\sigma$ into $\mathbb P_{data}$. This gives us freedom. In practice, we pick a level $\sigma_{max}$ at which $\mathbb P_{\sigma_{max}}$ is easy to sample (e.g., close to a Gaussian), and start the ODE there.
 
 **Lemma**: $(\Phi_\sigma)^{\sharp}\mathbb P_\sigma = \mathbb P_{data}$ for all $\sigma$, where the pushforward is $(\Phi_\sigma)^{\sharp}\mathbb P_\sigma(A) := \mathbb P_\sigma(\Phi_\sigma^{-1}(A))$ for measurable $A\subseteq\mathbb R^n$. Equivalently, $\Phi_\sigma(X_\sigma)\overset{d}{=}Y$ ($\overset{d}{=}$: equal in distribution): carrying states at level $\sigma$ back to level $0$ turns $\mathbb P_\sigma$ into $\mathbb P_{data}$.
 
