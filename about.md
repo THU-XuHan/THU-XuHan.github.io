@@ -16,7 +16,11 @@ key: page-about
 <img src="/assets/images/me1.png" alt="Me" height="400">
 </div>
 
-I am a G3 PhD student at Caltech, advised by [Prof. Steven Low](https://netlab.caltech.edu/) in the Department of Computing + Mathematical Sciences. My research focuses on uncertainty quantification and risk management from the perspective of optimization, including scenario programs and distributionally robust optimization. I am also interested in electricity market and virtual trading.
+I am a G3 PhD student at Caltech, advised by [Prof. Steven Low](https://netlab.caltech.edu/) in the Department of Computing + Mathematical Sciences.
+
+**Research Interests:** Decision-making and risk quantification under uncertainty, combining stochastic and distributionally robust optimization, probabilistic forecasting with generative models, and reinforcement learning, with applications to electricity markets and energy systems.
+
+**Keywords:** Risk quantification, stochastic optimization, generative models, probabilistic forecasting, reinforcement learning, electricity markets
 
 Before, I conducted most of my research on developing specialized numerical algorithms to accelerate the simulation of power electronics-based power systems (see my selected [publications](/publication.html)).
 
