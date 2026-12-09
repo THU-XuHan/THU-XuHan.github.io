@@ -27,7 +27,7 @@ Note: how to sample from a hard-to-sample data distribution by learning a veloci
 - ODE (ordinary differential equation): $dx_\sigma/d\sigma = v^\*\_\sigma(x_\sigma)$, where $x_\sigma\in\mathbb R^n$ is a deterministic trajectory
 - Flow map $\Phi_\sigma: x\mapsto x_0$ integrates the ODE backward from state $x$ at level $\sigma$ to level $0$ (assuming the ODE is well-posed); $\Phi_0=\mathrm{id}$ (identity map)
 
-**Lemma**: $(\Phi_\sigma)^\#\mathbb P_\sigma = \mathbb P_{data}$ for all $\sigma$, where the pushforward is $(\Phi_\sigma)^\#\mathbb P_\sigma(A) := \mathbb P_\sigma(\Phi_\sigma^{-1}(A))$ for measurable $A\subseteq\mathbb R^n$. Equivalently, $\Phi_\sigma(X_\sigma)\overset{d}{=}Y$ ($\overset{d}{=}$: equal in distribution): carrying states at level $\sigma$ back to level $0$ turns $\mathbb P_\sigma$ into $\mathbb P_{data}$.
+**Lemma**: $(\Phi_\sigma)^{\sharp}\mathbb P_\sigma = \mathbb P_{data}$ for all $\sigma$, where the pushforward is $(\Phi_\sigma)^{\sharp}\mathbb P_\sigma(A) := \mathbb P_\sigma(\Phi_\sigma^{-1}(A))$ for measurable $A\subseteq\mathbb R^n$. Equivalently, $\Phi_\sigma(X_\sigma)\overset{d}{=}Y$ ($\overset{d}{=}$: equal in distribution): carrying states at level $\sigma$ back to level $0$ turns $\mathbb P_\sigma$ into $\mathbb P_{data}$.
 
 - Implication: if some level $\sigma_{max}$ has an easy-to-sample $\mathbb P_{\sigma_{max}}$, then $x\sim\mathbb P_{\sigma_{max}}$ gives $\Phi_{\sigma_{max}}(x)\sim\mathbb P_{data}$, where $\Phi_{\sigma_{max}}$ comes from $v^\*\_\sigma$ by numerical ODE integration.
 - Two questions: (1) why does the lemma hold? (2) how do we get $v^\*\_\sigma$?
