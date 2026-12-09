@@ -8,6 +8,8 @@ Note: how to sample from a hard-to-sample data distribution by learning a veloci
 
 <!--more-->
 
+**Why another note?** I have read many popular blog posts explaining diffusion models, and none of them fully satisfied me: they often go through stochastic differential equations, score functions, or variational bounds before the core idea becomes visible. I find the ODE perspective below the cleanest and most self-contained. All you need is one simple lemma, plus basic probability (conditional expectation) and basic ODEs.
+
 **Goal**: sample from a hard-to-sample $\mathbb P_{data}$ on $\mathbb R^n$ by sampling an easy distribution and transporting the samples.
 
 **The big picture**: seen through the lens of ODEs, flow matching and diffusion are remarkably simple. Both find a vector field $v(x,\sigma)$ such that the solution map of the ODE $dx_\sigma/d\sigma = v(x_\sigma,\sigma)$ pushes an easy-to-sample distribution forward onto the hard-to-sample $\mathbb P_{data}$. The ODE is the bridge between the two distributions: draw a sample at the easy end, follow the ODE to the other end, and you get a data sample. Everything else, such as noise schedules and training losses, is about how to choose and learn this vector field.
