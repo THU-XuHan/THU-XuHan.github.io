@@ -9,6 +9,8 @@ mermaid: true
 mathjax: true
 ---
 
+English version: [Why Are Electricity Markets Designed This Way?](/note/2026/07/13/dart-market-note.html)
+
 电力市场是一个非常有趣的市场。和大部分商品市场不同，它有两个很特别的特点：
 
 <!--more-->

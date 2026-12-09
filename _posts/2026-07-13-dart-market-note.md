@@ -9,6 +9,8 @@ mermaid: true
 mathjax: true
 ---
 
+中文版：[电力市场为什么这么设计？](/note-中文版/2026/07/13/dart-market-note-zh.html)
+
 Electricity markets are a genuinely interesting kind of market. Unlike most commodity markets, they have two distinctive features:
 
 <!--more-->

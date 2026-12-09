@@ -1,3 +1,8 @@
 <!-- start custom head snippets -->
-
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{%- if page.title -%}{{ page.title }}{%- else -%}{{ site.title }}{%- endif -%}">
+<meta property="og:description" content="{%- if page.excerpt -%}{{ page.excerpt | strip_html | strip_newlines | strip | truncate: 160 }}{%- else -%}{{ site.description | strip | strip_newlines }}{%- endif -%}">
+<meta property="og:image" content="{{ site.url }}/assets/images/me_square.png">
+<meta name="twitter:card" content="summary">
 <!-- end custom head snippets -->

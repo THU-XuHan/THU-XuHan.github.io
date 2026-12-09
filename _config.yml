@@ -22,7 +22,7 @@ url     : https://thu-xuhan.github.io # the base hostname & protocol for your si
 baseurl : "" # does not include hostname
 title   : Han Xu
 description: > # this means to ignore newlines until "Language & timezone"
-  Thanks for stopping by!
+  Han Xu, PhD student at Caltech (CMS). Research on decision-making and risk quantification under uncertainty - stochastic and distributionally robust optimization, generative models, reinforcement learning, electricity markets.
 
 
 ## => Language and Timezone
@@ -38,7 +38,7 @@ author:
   name      : Han Xu
   url       :
   avatar    : /assets/images/me.png # path or url of avatar image (square)
-  bio       : I am a PhD student at Caltech CMS department. Previously, I obtained my bachelor and master degrees at Tsinghua University.
+  bio       : G3 PhD student at Caltech CMS. Decision-making and risk quantification under uncertainty, with applications to electricity markets and energy systems.
   email     : hxu2@caltech.edu
   facebook  : # "user_name" the last part of your profile url, e.g. https://www.facebook.com/user_name
   twitter   : # "user_name" the last part of your profile url, e.g. https://twitter.com/user_name
@@ -49,7 +49,7 @@ author:
   zhihu     : # "user_name" the last part of your profile url, e.g. https://www.zhihu.com/people/user_name
   douban    : # "user_name" the last part of your profile url, e.g. https://www.douban.com/people/user_name
   linkedin  : # "user_name" the last part of your profile url, e.g. https://www.linkedin.com/in/user_name
-  github    : # "user_name" the last part of your profile url, e.g. https://github.com/user_name
+  github    : THU-XuHan # "user_name" the last part of your profile url, e.g. https://github.com/user_name
   npm       : # "user_name" the last part of your profile url, e.g. https://www.npmjs.com/~user_name
 
 
@@ -98,12 +98,12 @@ chart: true # false (default), true
 
 ## => Paginate
 ##############################
-paginate: 7
+# paginate: 7 (disabled: Notes page is grouped by category)
 paginate_path: /blog/page:num # don't change this unless for special need
 
 ## => Sources
 ##############################
-sources: # bootcdn (default), unpkg
+sources: unpkg # bootcdn (default; bootcss.com CDN is unreliable outside China), unpkg
 
 
 ## => Sharing
