@@ -1,11 +1,7 @@
 ---
-layout: article
 title: Flow Matching and Diffusion — Sampling by Transporting Noise with an ODE
-key: 10007
 tags: note
 category: note
-lang: en
-mathjax: true
 ---
 
 Note: how to sample from a hard-to-sample data distribution by learning a velocity field and integrating an ODE — the shared core of flow matching and diffusion models.

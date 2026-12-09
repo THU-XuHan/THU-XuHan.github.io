@@ -1,11 +1,7 @@
 ---
-layout: article
 title: How to build a personal website?
-key: 10001
 tags: note
 category: note
-lang: en
-mermaid: true
 ---
 
 I built my website through jekyll. You can check out the following contents to learn how to build a personal website from scratch.

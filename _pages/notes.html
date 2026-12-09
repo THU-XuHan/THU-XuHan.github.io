@@ -1,0 +1,24 @@
+---
+layout: archive
+title: "Notes & Projects"
+permalink: /blog/
+author_profile: true
+redirect_from:
+  - /year-archive/
+---
+
+{% include base_path %}
+
+{%- assign groups = "note|Notes|Short write-ups on research topics, electricity markets, and tools.;note-中文版|笔记（中文版）|部分笔记的中文版本。;research-project|Research Projects|Selected research projects.;research-project-中文版|研究项目（中文版）|研究项目的中文版本。" | split: ";" -%}
+
+{% for g in groups %}
+  {% assign parts = g | split: "|" %}
+  {% assign group_posts = site.posts | where: "category", parts[0] %}
+  {% if group_posts.size > 0 %}
+  <h2 id="{{ parts[0] }}" class="archive__subtitle">{{ parts[1] }}</h2>
+  <p class="page__meta">{{ parts[2] }}</p>
+  {% for post in group_posts %}
+    {% include archive-single.html %}
+  {% endfor %}
+  {% endif %}
+{% endfor %}

@@ -1,12 +1,7 @@
 ---
-layout: article
 title: Why Are Electricity Markets Designed This Way? — From Two Core Features to DA/RT Markets and Virtual Trading
-key: 10004
 tags: note
 category: note
-lang: en
-mermaid: true
-mathjax: true
 ---
 
 中文版：[电力市场为什么这么设计？](/note-中文版/2026/07/13/dart-market-note-zh.html)

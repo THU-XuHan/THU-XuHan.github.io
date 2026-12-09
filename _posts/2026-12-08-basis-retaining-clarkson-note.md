@@ -1,11 +1,7 @@
 ---
-layout: article
 title: Basis-Retaining Clarkson's Algorithm — Solving Convex Programs with Millions of Constraints, Up to ~95× Faster
-key: 10006
 tags: note
 category: note
-lang: en
-mathjax: true
 ---
 
 Note on our work (accepted by **CDC 2026**) with Richard Chen, Yiheng Xie, and Steven H. Low (Caltech): a simple twist on a classic randomized algorithm — *keep the basis between iterations* — that speeds up convex programs with a huge number of constraints by one to two orders of magnitude, with provable guarantees.

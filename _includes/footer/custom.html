@@ -1,0 +1,33 @@
+<!-- start custom footer snippets -->
+
+<!-- MathJax: allow $...$ for inline math (kramdown turns $$...$$ into \[...\]) -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true,
+      tags: 'ams'
+    }
+  };
+</script>
+<script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
+
+<!-- Mermaid diagrams from ```mermaid code blocks -->
+<script type="module">
+  const blocks = document.querySelectorAll('pre > code.language-mermaid');
+  if (blocks.length) {
+    const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs');
+    blocks.forEach((code) => {
+      const div = document.createElement('div');
+      div.className = 'mermaid';
+      div.textContent = code.textContent;
+      const wrapper = code.closest('div.highlighter-rouge') || code.parentElement;
+      wrapper.replaceWith(div);
+    });
+    mermaid.initialize({ startOnLoad: false, theme: 'neutral' });
+    await mermaid.run({ querySelector: '.mermaid' });
+  }
+</script>
+
+<!-- end custom footer snippets -->
